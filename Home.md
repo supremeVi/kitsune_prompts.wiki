@@ -1,4 +1,4 @@
-[Гайд] (https://vk.com/@kitsuneai-guide) 
+[Гайд](https://vk.com/@kitsuneai-guide)
 
 [Гайд по тегам](https://vk.com/@kitsuneai-gaid-po-tegam-v-kitsune-ai)
 
